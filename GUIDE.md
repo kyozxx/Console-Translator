@@ -171,7 +171,7 @@ Cần **Android TV / Google TV 9 trở lên**. Xem phiên bản: Cài đặt →
 
 | Loại TV | Mã Downloader | APK |
 | --- | --- | --- |
-| Android TV / Google TV thông thường | **8179089** | [TV 3.3.13](https://api.kyozx.cloud/tv/latest) |
+| Android TV / Google TV thông thường | **8179089** | [TV 3.4.0](https://api.kyozx.cloud/tv/latest) |
 | Xiaomi nội địa Trung Quốc | **2484675** | [TV 3.3.12-mi](https://api.kyozx.cloud/tv/latest-mi) |
 
 1. Trên TV, cài Downloader by AFTVnews từ Google Play nếu có. Cho phép Downloader cài APK trong Cài đặt → Ứng dụng → Quyền truy cập đặc biệt → Cài đặt ứng dụng không rõ nguồn.
